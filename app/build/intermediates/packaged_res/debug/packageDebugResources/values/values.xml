@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="border">#1E2C2218</color>
+    <color name="colorBackground">#F7F3ED</color>
+    <color name="colorOnBackground">#2A2218</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorOnSurface">#2A2218</color>
+    <color name="colorPrimary">#D95E27</color>
+    <color name="colorPrimaryVariant">#C0521F</color>
+    <color name="colorSecondary">#3A6B3E</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="cream">#F7F3ED</color>
+    <color name="green">#3A6B3E</color>
+    <color name="green_pale">#EAF3EB</color>
+    <color name="orange">#D95E27</color>
+    <color name="orange_light">#F2905A</color>
+    <color name="orange_pale">#FBE8DA</color>
+    <color name="red">#C0392B</color>
+    <color name="red_pale">#FDECEA</color>
+    <color name="text">#2A2218</color>
+    <color name="text_muted">#7A6F63</color>
+    <color name="warm_dark">#1C1612</color>
+    <color name="white">#FFFFFF</color>
+    <string name="action_logout">Cerrar sesión</string>
+    <string name="action_map">Mapa</string>
+    <string name="add_pet_title">Nueva mascota</string>
+    <string name="app_name">PetRescue</string>
+    <string name="btn_add_first">+ Registrar mi primera mascota</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="btn_next">Siguiente</string>
+    <string name="btn_register">Crear cuenta</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_skip">Saltar</string>
+    <string name="empty_pets">Aún no tienes mascotas registradas</string>
+    <string name="empty_pets_sub">Registra a tu compañero para protegerlo</string>
+    <string name="gcm_defaultSenderId" translatable="false">978395618115</string>
+    <string name="google_api_key" translatable="false">AIzaSyD7-4wzWeJuPgPgz0asxTEtBcngSaRX_O0</string>
+    <string name="google_app_id" translatable="false">1:978395618115:android:50dea9c4653df520adadf6</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD7-4wzWeJuPgPgz0asxTEtBcngSaRX_O0</string>
+    <string name="google_storage_bucket" translatable="false">petapp-61f09.firebasestorage.app</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_name">Nombre completo</string>
+    <string name="label_password">Contraseña</string>
+    <string name="map_title">Mapa de avistamientos</string>
+    <string name="pets_title">Mis mascotas</string>
+    <string name="project_id" translatable="false">petapp-61f09</string>
+    <string name="report_title">Reportar avistamiento</string>
+    <string name="tagline">Puebla · Rescate animal colaborativo</string>
+    <style name="Theme.PetRescue" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/orange</item>
+        <item name="colorPrimaryVariant">@color/orange_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/green</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/cream</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.PetRescue.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    <style name="Theme.PetRescue.Splash" parent="Theme.PetRescue">
+        <item name="android:windowBackground">@color/cream</item>
+    </style>
+    <style name="Widget.PetRescue.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/orange</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">100dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Widget.PetRescue.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/border</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="cornerRadius">100dp</item>
+    </style>
+</resources>

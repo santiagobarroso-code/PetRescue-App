@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/cream">
+    <com.google.android.material.appbar.AppBarLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/cream" app:elevation="0dp">
+        <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/cream" app:titleTextColor="@color/warm_dark" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Tipo de reporte *" android:textSize="13sp" android:textColor="@color/text" android:layout_marginBottom="6dp" />
+            <Spinner android:id="@+id/spinnerTipo" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="14dp" android:background="@drawable/bg_spinner" android:padding="12dp" />
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Descripcion de la mascota *" android:layout_marginBottom="14dp"
+                app:boxCornerRadiusBottomEnd="12dp" app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusTopStart="12dp">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine" android:minLines="3" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Telefono de contacto (opcional)" android:layout_marginBottom="14dp"
+                app:boxCornerRadiusBottomEnd="12dp" app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusTopStart="12dp">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTel" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <androidx.cardview.widget.CardView android:id="@+id/cardPhoto"
+                android:layout_width="match_parent" android:layout_height="120dp"
+                android:layout_marginBottom="14dp" app:cardCornerRadius="12dp"
+                android:clickable="true" android:focusable="true" app:cardBackgroundColor="@color/orange_pale">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:id="@+id/ivFoto" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                    <TextView android:id="@+id/tvPhotoHint"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_gravity="center" android:text="📷  Toca para agregar foto"
+                        android:textSize="14sp" android:textColor="@color/orange" />
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ubicacion exacta *" android:textSize="13sp" android:textColor="@color/text" android:layout_marginBottom="6dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMyLocation" style="@style/Widget.PetRescue.Button.Outlined"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="📍  Usar mi ubicacion actual" android:layout_marginBottom="10dp" />
+            <fragment android:id="@+id/pickMap" android:name="com.google.android.gms.maps.SupportMapFragment"
+                android:layout_width="match_parent" android:layout_height="200dp" android:layout_marginBottom="6dp" />
+            <TextView android:id="@+id/tvCoords"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="12sp" android:textColor="@color/green" android:layout_marginBottom="20dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave" style="@style/Widget.PetRescue.Button"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Enviar reporte" />
+            <ProgressBar android:id="@+id/progressBar"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="12dp"
+                android:indeterminateTint="@color/orange" android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

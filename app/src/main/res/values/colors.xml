@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orange">#D95E27</color>
+    <color name="orange_light">#F2905A</color>
+    <color name="orange_pale">#FBE8DA</color>
+    <color name="cream">#F7F3ED</color>
+    <color name="warm_dark">#1C1612</color>
+    <color name="text">#2A2218</color>
+    <color name="text_muted">#7A6F63</color>
+    <color name="green">#3A6B3E</color>
+    <color name="green_pale">#EAF3EB</color>
+    <color name="red">#C0392B</color>
+    <color name="red_pale">#FDECEA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="border">#1E2C2218</color>
+    <color name="colorPrimary">#D95E27</color>
+    <color name="colorPrimaryVariant">#C0521F</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#3A6B3E</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorBackground">#F7F3ED</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnBackground">#2A2218</color>
+    <color name="colorOnSurface">#2A2218</color>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PetRescue</string>
+    <string name="tagline">Puebla · Rescate animal colaborativo</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="btn_register">Crear cuenta</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_next">Siguiente</string>
+    <string name="btn_skip">Saltar</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_password">Contraseña</string>
+    <string name="label_name">Nombre completo</string>
+    <string name="pets_title">Mis mascotas</string>
+    <string name="map_title">Mapa de avistamientos</string>
+    <string name="report_title">Reportar avistamiento</string>
+    <string name="add_pet_title">Nueva mascota</string>
+    <string name="empty_pets">Aún no tienes mascotas registradas</string>
+    <string name="empty_pets_sub">Registra a tu compañero para protegerlo</string>
+    <string name="btn_add_first">+ Registrar mi primera mascota</string>
+    <string name="action_map">Mapa</string>
+    <string name="action_logout">Cerrar sesión</string>
+</resources>

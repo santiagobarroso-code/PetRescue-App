@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978395618115",
+    "project_id": "petapp-61f09",
+    "storage_bucket": "petapp-61f09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978395618115:android:50dea9c4653df520adadf6",
+        "android_client_info": {
+          "package_name": "com.petrescue.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7-4wzWeJuPgPgz0asxTEtBcngSaRX_O0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

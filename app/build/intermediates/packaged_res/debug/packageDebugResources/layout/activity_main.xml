@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/cream" app:elevation="0dp">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+            android:background="@color/cream"
+            app:titleTextColor="@color/warm_dark" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="16dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <TextView android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textColor="@color/text_muted"
+            android:layout_marginBottom="16dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp" android:layout_height="80dp" android:layout_weight="1"
+                android:layout_margin="4dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="@color/orange_pale">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:orientation="vertical" android:gravity="center" android:padding="8dp">
+                    <TextView android:id="@+id/tvStatTotal"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0" android:textSize="28sp" android:textColor="@color/orange" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Mascotas" android:textSize="11sp" android:textColor="@color/text_muted" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp" android:layout_height="80dp" android:layout_weight="1"
+                android:layout_margin="4dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="@color/red_pale">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:orientation="vertical" android:gravity="center" android:padding="8dp">
+                    <TextView android:id="@+id/tvStatLost"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0" android:textSize="28sp" android:textColor="@color/red" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Perdidas" android:textSize="11sp" android:textColor="@color/text_muted" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp" android:layout_height="80dp" android:layout_weight="1"
+                android:layout_margin="4dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="@color/green_pale">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:orientation="vertical" android:gravity="center" android:padding="8dp">
+                    <TextView android:id="@+id/tvStatSafe"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0" android:textSize="28sp" android:textColor="@color/green" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="En casa" android:textSize="11sp" android:textColor="@color/text_muted" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+        <androidx.cardview.widget.CardView android:id="@+id/cardMap"
+            android:layout_width="match_parent" android:layout_height="72dp"
+            android:layout_marginBottom="16dp" app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="@color/warm_dark" android:clickable="true" android:focusable="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🗺️" android:textSize="28sp" android:layout_marginEnd="12dp"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Mapa de avistamientos" android:textSize="15sp"
+                        android:textColor="@color/white" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Reportes en tiempo real · Puebla"
+                        android:textSize="12sp" android:textColor="#88FFFFFF" />
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="●  En vivo" android:textSize="11sp" android:textColor="@color/orange_light" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <ProgressBar android:id="@+id/progressBar"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal" android:indeterminateTint="@color/orange" />
+        <LinearLayout android:id="@+id/layoutEmpty"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center" android:padding="32dp"
+            android:visibility="gone">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🐾" android:textSize="52sp" android:layout_marginBottom="12dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/empty_pets" android:textSize="18sp"
+                android:textColor="@color/warm_dark" android:textStyle="bold" android:gravity="center" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/empty_pets_sub" android:textSize="14sp"
+                android:textColor="@color/text_muted" android:gravity="center" android:layout_marginTop="8dp" android:layout_marginBottom="20dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddFirst" style="@style/Widget.PetRescue.Button"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="+ Registrar mascota" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvPets"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:visibility="gone" />
+    </LinearLayout>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddPet"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end" android:layout_margin="16dp"
+        android:src="@android:drawable/ic_input_add"
+        app:backgroundTint="@color/orange" app:tint="@color/white" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
