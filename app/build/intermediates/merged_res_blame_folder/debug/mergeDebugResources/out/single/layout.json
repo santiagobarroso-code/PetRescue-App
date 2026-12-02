@@ -1,42 +1,38 @@
 [
     {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\activity_map.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\activity_map.xml"
+        "merged": "com.petrescue.app-mergeDebugResources-50:/layout/item_pet.xml",
+        "source": "com.petrescue.app-main-53:/layout/item_pet.xml"
     },
     {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\activity_main.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\activity_main.xml"
+        "merged": "com.petrescue.app-mergeDebugResources-50:/layout/activity_map.xml",
+        "source": "com.petrescue.app-main-53:/layout/activity_map.xml"
     },
     {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\activity_splash.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\activity_splash.xml"
+        "merged": "com.petrescue.app-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "com.petrescue.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.petrescue.app-mergeDebugResources-50:/layout/activity_report.xml",
+        "source": "com.petrescue.app-main-53:/layout/activity_report.xml"
     },
     {
         "merged": "com.petrescue.app-mergeDebugResources-50:/layout/activity_onboarding.xml",
         "source": "com.petrescue.app-main-53:/layout/activity_onboarding.xml"
     },
     {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\activity_onboarding.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\activity_onboarding.xml"
+        "merged": "com.petrescue.app-mergeDebugResources-50:/layout/activity_auth.xml",
+        "source": "com.petrescue.app-main-53:/layout/activity_auth.xml"
     },
     {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\item_avistamiento.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\item_avistamiento.xml"
+        "merged": "com.petrescue.app-mergeDebugResources-50:/layout/activity_splash.xml",
+        "source": "com.petrescue.app-main-53:/layout/activity_splash.xml"
     },
     {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\activity_add_pet.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\activity_add_pet.xml"
+        "merged": "com.petrescue.app-mergeDebugResources-50:/layout/item_avistamiento.xml",
+        "source": "com.petrescue.app-main-53:/layout/item_avistamiento.xml"
     },
     {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\activity_report.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\activity_report.xml"
-    },
-    {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\item_pet.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\item_pet.xml"
-    },
-    {
-        "merged": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-mergeDebugResources-50:\\layout\\activity_auth.xml",
-        "source": "C:\\Users\\santi\\.gradle\\daemon\\8.7\\com.petrescue.app-main-53:\\layout\\activity_auth.xml"
+        "merged": "com.petrescue.app-mergeDebugResources-50:/layout/activity_add_pet.xml",
+        "source": "com.petrescue.app-main-53:/layout/activity_add_pet.xml"
     }
 ]

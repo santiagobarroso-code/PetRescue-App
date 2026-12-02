@@ -1,0 +1,20 @@
+# Gradle y Android Studio
+.gradle/
+build/
+/app/build/
+.idea/
+*.iml
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+
+# Configuración local (ruta del SDK y llave de Google Maps)
+local.properties
+
+# Configuración de Firebase: cada quien usa la suya
+app/google-services.json
+
+# Llaves de firma
+*.jks
+*.keystore

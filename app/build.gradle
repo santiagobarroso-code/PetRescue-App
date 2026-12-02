@@ -4,6 +4,14 @@ plugins {
     id 'com.google.gms.google-services'
 }
 
+// La llave de Google Maps se guarda en local.properties (que no se sube a git):
+//   MAPS_API_KEY=tu_llave
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withInputStream { localProperties.load(it) }
+}
+
 android {
     namespace 'com.petrescue.app'
     compileSdk 34
@@ -15,6 +23,7 @@ android {
         versionCode 1
         versionName "1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        manifestPlaceholders = [MAPS_API_KEY: localProperties.getProperty('MAPS_API_KEY', '')]
     }
 
     buildTypes {
